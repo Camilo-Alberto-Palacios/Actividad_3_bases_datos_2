@@ -1,0 +1,9 @@
+*.pdf
+*.docx
+*.doc
+*.md
+!GUIA_PROYECTO_BI_MYSQL.md
+!Role_3_Deliverables.md
+!walkthrough.md
+!task.md
+!implementation_plan.md
